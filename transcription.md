@@ -2,7 +2,7 @@
 
 **RNA polymerization**, also known as **transcription**, is the **biological process** by which the **[genetic information](./gene.md)** in DNA is copied into **[RNA](./rna.md)** .  
 
-This process is essential for **[gene](./gene.md)  expression**, because RNA serves as the **intermediate molecule** that carries genetic instructions from **[DNA](./dna.md)** to the machinery that builds proteins.
+This process is essential for **[gene](./gene.md)  expression**, because RNA serves as the **intermediate molecule** that carries genetic instructions from **[DNA](./DNA.md)** to the machinery that builds proteins.
 
 ### Purpose of RNA Polymerization
 - Converts **genetic information** in DNA into **RNA** (especially messenger RNA, or mRNA).
