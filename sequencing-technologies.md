@@ -108,7 +108,7 @@ Those four gaps are exactly why third-generation sequencing exists.
 8. Quality control → alignment → variant calling      ← the next pages
 ```
 
-![RNA processing and proteins](img/rna-processing-proteins.jpg)
+![Comparison of Sanger, short-read NGS, and long-read sequencing tradeoffs](img/sequencing-platforms.svg)
 
 **Note step 6: every base comes with a quality score.** The sequencer does not just say "A" — it says "A, and I'm 99.9% sure". That quality information is what the FASTQ format carries, and it is what quality control filters on.
 

@@ -6,7 +6,7 @@
 
 This single sentence is the reason bioinformatics is a coherent subject and not a pile of tricks. Every file format, every algorithm, every prediction in this repo is downstream of it.
 
-![The central dogma](img/exon-introns.jpg)
+![Diagram showing information flow from DNA through transcription to RNA and translation to protein](img/central-dogma.svg)
 
 ---
 

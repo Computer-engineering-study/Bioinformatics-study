@@ -15,7 +15,7 @@ Because **different genes are switched on**. RNA-seq measures *which* genes are 
 
 > Count how many mRNA molecules of each gene exist in the cell. **More mRNA = more expression.**
 
-![RNA processing and proteins](img/rna-processing-proteins.jpg)
+![RNA-seq workflow from biological sample through sequencing, count matrix, differential expression, and enrichment](img/rna-seq-workflow.svg)
 
 ---
 

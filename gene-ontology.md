@@ -108,7 +108,7 @@ where:
 | $n$ | your gene list (400) |
 | $k$ | overlap observed (30) |
 
-![Gene regulatory network](img/grn.png)
+![GO enrichment workflow comparing a selected gene list with its background universe and applying false-discovery-rate correction](img/go-enrichment.svg)
 
 ### The multiple-testing trap (again)
 

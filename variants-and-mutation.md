@@ -128,7 +128,7 @@ Remember from [central-dogma.md](central-dogma.md) that the code is **degenerate
 
 > A single base change can be harmless (synonymous) or devastating (frameshift). The position and the reading frame decide which.
 
-![RNA processing](img/rna-processing-proteins.jpg)
+![Variant-calling workflow from reads through alignment and pileup evidence to filtered VCF calls](img/variant-calling-pipeline.svg)
 
 ---
 
