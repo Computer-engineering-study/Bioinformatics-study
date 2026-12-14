@@ -200,33 +200,6 @@ Read top to bottom; each row depends on the row above.
 
 ---
 
-## 🎯 What each new page adds — and why it was missing
-
-| New page | Fills the gap | Connects to |
-| --- | --- | --- |
-| [how-to-read.md](how-to-read.md) | No map existed | everything |
-| [central-dogma.md](central-dogma.md) | The frame was implicit | DNA, RNA, proteins |
-| [sequencing-technologies.md](sequencing-technologies.md) | Repo described DNA but not how data is read | files, alignment |
-| [file-formats.md](file-formats.md) | Only a term list existed | sequencing → alignment |
-| [sequence-alignment.md](sequence-alignment.md) | No algorithm content at all | variants, MSA, structure |
-| [variants-and-mutation.md](variants-and-mutation.md) | Mutation mentioned in one paragraph | alignment → annotation |
-| [rna-seq.md](rna-seq.md) | Expression described, not measured | transcription → DE |
-| [differential-expression.md](differential-expression.md) | No statistics anywhere | RNA-seq → GO |
-| [gene-ontology.md](gene-ontology.md) | GO described, enrichment not | DE → biology |
-| [epigenetics.md](epigenetics.md) | Mentioned in cell-differentiation only | chromatin → regulation |
-| [evolution-and-phylogenetics.md](evolution-and-phylogenetics.md) | Not covered | alignment → trees |
-| [protein-structure-prediction.md](protein-structure-prediction.md) | Proteins described, folding predicted? | alignment → function |
-| [algorithms.md](algorithms.md) | The CS side was absent | everything computational |
-| [machine-learning-bioinformatics.md](machine-learning-bioinformatics.md) | Not covered | datasets, prediction |
-| [systems-biology.md](systems-biology.md) | pathways.md but no network theory | differentiation → network |
-| [molecular-biology-techniques.md](molecular-biology-techniques.md) | No wet lab context | sequencing, DNA computing |
-| [dataset.md](dataset.md) | Where does data come from? | everything |
-| [dna-computing.md](dna-computing.md) | Not covered | the whole repo |
-| [glossary.md](glossary.md) | Terms scattered across pages | everything |
-| [roadmap.md](roadmap.md) | No reading order | everything |
-
----
-
 ## ✅ If you have one evening — read these six
 
 1. [central-dogma.md](central-dogma.md) — the frame
