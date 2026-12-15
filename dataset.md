@@ -10,6 +10,10 @@ This page is the map of the public data landscape — the practical side of [fil
 
 ## The major primary databases
 
+![Map linking sequence repositories, INSDC archives, specialist databases, and other biological resources](img/bioinformatics-databases-map.png)
+
+*Image: [Sequence-database relationships](https://dmnfarrell.github.io/bioinformatics/sequence-databases).*
+
 | Database | What it stores | Access |
 | --- | --- | --- |
 | **NCBI GenBank / RefSeq** | Sequences (DNA, RNA, protein) | Free, API |

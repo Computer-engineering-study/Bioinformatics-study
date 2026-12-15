@@ -78,6 +78,10 @@ The **[genetic code](./gene.md)** is the set of rules by which information encod
 
 ## Stages of Translation
 
+![Translation stages: initiation, elongation, and termination at the ribosome](img/translation-stages.jpg)
+
+*Image: [Protein synthesis and translation](https://teachmephysiology.com/biochemistry/protein-synthesis/dna-translation/).*
+
 Translation occurs in **three main stages**:
 
 ### 1. Initiation

@@ -48,6 +48,10 @@ Within this chain, there is a repeating and consistent sequence of atoms called 
 ---
 
 ## What is Secondary Structure?
+
+![Alpha helix and beta sheet, two common protein secondary structures](img/protein-secondary-structure.png)
+
+*Image: [Alpha and beta secondary structures](https://commons.wikimedia.org/wiki/File:Alpha_beta_structure_(full).png).*
 After amino acids join into a polypeptide chain, the **backbone** can fold into regular patterns, stabilized by **hydrogen bonds** between backbone atoms.  
 
 The two most common secondary structures are:  

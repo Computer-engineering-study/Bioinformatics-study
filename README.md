@@ -2,6 +2,10 @@
 
 > **Biology is data waiting to be decoded — and this repo is the decoding, in order.**
 
+![Central dogma diagram showing the flow of biological information through DNA, RNA, and protein](img/central-dogma-reference.jpg)
+
+*Image: [Central dogma overview](https://rotel.pressbooks.pub/genetics1/part/overview-of-central-dogma-and-replication/).*
+
 Every page here answers one question and hands you the next one. There is no floating topic: DNA leads to the central dogma, the central dogma leads to sequencing, sequencing leads to files, files lead to alignment, alignment leads to variants, variants lead to interpretation — and interpretation leads to protein structure and DNA computing.
 
 ---

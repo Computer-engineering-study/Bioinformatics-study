@@ -26,6 +26,10 @@ This makes it possible to:
 
 ##  The Three Ontologies of GO
 
+![Gene Ontology graph showing biological process terms connected from broad to more specific concepts](img/go-ontology-branches.png)
+
+*Image: [What is Gene Ontology?](https://www.ebi.ac.uk/training/online/courses/goa-and-quickgo-quick-tour/what-is-go/).*
+
 Gene Ontology is divided into **three main categories**, called **ontologies**:
 
 | **Ontology** | **Abbreviation** | **Describes** | **Example** |

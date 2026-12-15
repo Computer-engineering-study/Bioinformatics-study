@@ -113,6 +113,10 @@ Log makes **up-regulation and down-regulation symmetric** — a 2× increase and
 
 ## The volcano plot — reading it properly
 
+![Example RNA-seq volcano plot with downregulated, non-significant, and upregulated genes](img/differential-expression-volcano.png)
+
+*Image: [RNA-seq volcano plot](https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/rna-seq-viz-with-volcanoplot/tutorial.html).*
+
 A volcano plot is **logFC (x) vs −log₁₀(FDR) (y)**.
 
 | Region | Interpretation |

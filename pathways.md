@@ -69,6 +69,10 @@ A pathway involves several biological elements:
 
 ## 5. Example: Glycolysis (a Classic Pathway)
 
+![Glycolysis pathway diagram showing the major steps from glucose to pyruvate](img/glycolysis-pathway.webp)
+
+*Image: [Glycolysis pathway overview](https://lecturescribe.io/topics/glycolysis-steps-diagram).*
+
 **Glycolysis** is one of the most well-known **metabolic pathways**.
 
 | Step | Reaction | Enzyme | Key Detail |

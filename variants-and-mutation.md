@@ -31,6 +31,10 @@ Every two people differ by roughly **1 in 1000 bases** — about 3 million posit
 | **Structural variant (SV)** | >50 bp | deletion, duplication, inversion, translocation | Hard — needs long reads |
 | **CNV** | copy number change | 1 copy → 3 copies | Needs depth analysis |
 
+![Examples of structural variants, including insertion, inversion, translocation, deletion, and copy-number changes](img/structural-variant-types.png)
+
+*Image: [Structural variation overview](https://gatk.broadinstitute.org/hc/en-us/articles/9022476791323-Structural-Variants).*
+
 ### Why SNVs are easy and SVs are hard
 
 A short read (150 bp) covering an SNV contains the whole variant = the signal is inside one read.
@@ -49,6 +53,10 @@ FASTQ → align to reference → BAM → pileup → filter → VCF
 
 ### Step 1 — align
 Each read is placed on the reference. Now you know, for every position, which reads cover it.
+
+![IGV genome-browser view of aligned sequencing reads and coverage around a genomic region](img/igv-read-alignment-example.png)
+
+*Image: [Viewing read alignments in IGV](https://rnabio.org/module-02-alignment/0002/05/02/AlignVis_IGV/).*
 
 ### Step 2 — pileup
 Stack all reads at each position:
@@ -128,9 +136,9 @@ Remember from [central-dogma.md](central-dogma.md) that the code is **degenerate
 
 > A single base change can be harmless (synonymous) or devastating (frameshift). The position and the reading frame decide which.
 
-![IGV genome-browser view of aligned sequencing reads and coverage around a genomic region](img/igv-read-alignment-example.png)
+![Diagram comparing silent, missense, and nonsense point mutations and their effects on a codon](img/codon-mutation-consequences.png)
 
-*Image: [Viewing read alignments in IGV](https://rnabio.org/module-02-alignment/0002/05/02/AlignVis_IGV/).*
+*Image: [Types of point mutations](https://bio.libretexts.org/Courses/MiraCosta_College/Biotechnology_in_Society/08%3A_Genotype_to_Phenotype_and_Mutations/8.05%3A_Types_of_Mutations).*
 
 ---
 

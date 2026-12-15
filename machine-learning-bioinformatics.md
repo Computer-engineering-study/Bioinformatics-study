@@ -75,6 +75,10 @@ Task: given a protein sequence, predict its GO terms.
 
 ## Data leakage — the invisible danger
 
+![Information boundary diagram showing why model preprocessing must be fit only on training data](img/ml-data-leakage-boundary.png)
+
+*Image: [Preventing data leakage in model evaluation](https://alldaystech.com/guides/data-science/prevent-data-leakage-validation-splits-common-traps).*
+
 | Leakage | Example |
 | --- | --- |
 | Homologous sequences across splits | See above |

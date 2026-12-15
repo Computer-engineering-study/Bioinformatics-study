@@ -18,6 +18,10 @@ In simple terms:
 
 ## Basic Structure of a Gene
 
+![Eukaryotic gene structure showing promoter, exons, introns, untranslated regions, and coding sequence](img/eukaryotic-gene-structure.png)
+
+*Image: [Gene structure and regulation](https://pearson.com/channels/genetics/study-guides/gene-structure-and-regulation-transcription-and-rna).*
+
 A gene is not just a continuous piece of DNA—it has **specific regions** that control when, where, and how a gene is expressed.
 
 | Gene Region | Description |

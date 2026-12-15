@@ -74,6 +74,10 @@ Not all mismatches are equal. Changing Isoleucine to Leucine (very similar amino
 
 ## Pairwise alignment — three flavours
 
+![Alignment paths illustrate matches along diagonals and gaps as horizontal or vertical steps](img/sequence-alignment-paths.png)
+
+*Image: [Pairwise sequence alignment paths](https://www.insilicodesign.com/en/post/pairwise-sequence-alignment-revealing-genetic-differences-and-similarities).*
+
 ### 1. Global (Needleman–Wunsch)
 
 Aligns **the whole length of both** sequences.

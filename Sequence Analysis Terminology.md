@@ -1,5 +1,9 @@
 # Sequence Analysis Terminology
 
+![FASTQ, BAM, and VCF file types feeding into population-genomics analysis](img/file-formats-popgenomics.jpg)
+
+*Image: [Population-genomics file workflow](https://www.cd-genomics.com/pop-genomics/resources/prepare-fastq-bam-vcf-population-genomics-analysis.html).*
+
 ## Core File Formats
 **FASTA (.fa / .fasta)**  
 Sequence files containing DNA/RNA/protein. No quality scores.

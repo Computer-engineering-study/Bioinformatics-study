@@ -4,6 +4,10 @@ There are **hundreds of biological processes** described in the **Gene Ontology 
 
 This document summarizes key **biological processes** organized by category, along with their **GO IDs** and short explanations.
 
+![Gene Ontology biological-process terms arranged from broad concepts to more specific descendants](img/go-ontology-branches.png)
+
+*Image: [Gene Ontology training overview](https://www.ebi.ac.uk/training/online/courses/goa-and-quickgo-quick-tour/what-is-go/).*
+
 ---
 
 ## 🧬 1. Cellular and Molecular Processes

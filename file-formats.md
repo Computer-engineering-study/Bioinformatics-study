@@ -10,6 +10,10 @@ Every format in this page exists to answer a specific engineering problem: *this
 
 ## The formats, in the order you meet them
 
+![FASTQ, BAM, and VCF as successive data types in a population-genomics workflow](img/file-formats-popgenomics.jpg)
+
+*Image: [Population-genomics file workflow](https://www.cd-genomics.com/pop-genomics/resources/prepare-fastq-bam-vcf-population-genomics-analysis.html).*
+
 ```
 sequencer → FASTQ → (QC) → aligned → SAM → (sorted/indexed) → BAM/CRAM → variants → VCF
 ```

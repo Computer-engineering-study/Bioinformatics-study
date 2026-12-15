@@ -27,6 +27,10 @@ Every page in this repo starts with "we measured…". **Measured how?** This pag
 
 ## PCR — the single most important technique
 
+![PCR cycles showing DNA denaturation, primer annealing, and extension to amplify a target](img/pcr-cycle-libretexts.jpg)
+
+*Image: [PCR amplification diagram](https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_Laboratory_Manual_(Hartline)/01%3A_Labs/1.31%3A_PCR).*
+
 ### Three steps per cycle
 
 | Step | Temperature | What happens |
