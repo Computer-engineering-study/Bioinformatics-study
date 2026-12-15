@@ -15,7 +15,9 @@ Because **different genes are switched on**. RNA-seq measures *which* genes are 
 
 > Count how many mRNA molecules of each gene exist in the cell. **More mRNA = more expression.**
 
-![RNA-seq workflow from biological sample through sequencing, count matrix, differential expression, and enrichment](img/rna-seq-workflow.svg)
+![Illustration of RNA-seq library preparation, from mRNA extraction through cDNA synthesis, fragmentation, adapter addition, and amplification](img/rna-seq-library-preparation.jpg)
+
+*Image: [RNA-seq library preparation](https://www.cd-genomics.com/resouce-rna-seq-library-preparation-principles-protocol.html).*
 
 ---
 

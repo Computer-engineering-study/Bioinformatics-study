@@ -29,6 +29,10 @@ Every one of those operations is a **primitive on strings**. So a test tube is a
 
 ## The founding experiment — Adleman, 1994
 
+![Directed graph used to illustrate a Hamiltonian-path problem, the type of search Adleman encoded in DNA](img/hamiltonian-path-example.jpg)
+
+*Image: [DNA computing and Hamiltonian paths](https://www.cim.mcgill.ca/~scott/RIT/dna_computing.html).*
+
 Leonard Adleman solved the **Hamiltonian path problem** in DNA.
 
 | | |

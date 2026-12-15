@@ -12,6 +12,10 @@ Epigenetics is the answer: chemical marks on the DNA and its packaging that deci
 
 ## The mechanisms
 
+![DNA methylation and histone-associated chromatin organization](img/epigenetics-chromatin.jpg)
+
+*Image: [Epigenetic DNA methylation on chromatin](https://www.whatisepigenetics.com/fundamentals/).*
+
 ### 1. DNA methylation
 
 A methyl group added to a **cytosine** (usually in a CpG dinucleotide).

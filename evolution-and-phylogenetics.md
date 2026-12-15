@@ -80,6 +80,10 @@ This is where [sequence-alignment.md](sequence-alignment.md) pays off.
 
 ## 5. Phylogenetic trees
 
+![Phylogenetic tree showing sequence divergence from a common ancestor, with an insertion on one branch](img/phylogenetic-tree-example.png)
+
+*Image: [Introduction to phylogenetics and multiple sequence alignment](https://training.galaxyproject.org/training-material/topics/evolution/tutorials/abc_intro_phylo-msa/slides-plain.html).*
+
 ### What a tree represents
 
 A tree is a **hypothesis about branching order** — not a fact. Different genes can give different trees, and that disagreement is informative.

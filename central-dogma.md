@@ -6,7 +6,9 @@
 
 This single sentence is the reason bioinformatics is a coherent subject and not a pile of tricks. Every file format, every algorithm, every prediction in this repo is downstream of it.
 
-![Diagram showing information flow from DNA through transcription to RNA and translation to protein](img/central-dogma.svg)
+![Central dogma diagram showing DNA replication, transcription, RNA replication, reverse transcription, and translation](img/central-dogma-reference.jpg)
+
+*Image: [Overview of the central dogma](https://rotel.pressbooks.pub/genetics1/part/overview-of-central-dogma-and-replication/).*
 
 ---
 

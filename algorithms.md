@@ -45,6 +45,10 @@ A **k-mer** is a subsequence of length $k$. For k=3, the string `ATGCA` has k-me
 
 ## 2. Genome assembly — the de Bruijn graph
 
+![Sequencing reads decomposed into k-mers and connected into a de Bruijn graph for assembly](img/de-bruijn-graph-example.jpg)
+
+*Image: [De Bruijn graph assembly explanation](https://iba-amrt.vlabs.ac.in/exp/debruijn-graph/theory.html).*
+
 ### The problem
 
 You have millions of short reads. You don't have the original sequence. **Reconstruct it.**

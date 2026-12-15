@@ -128,7 +128,9 @@ Remember from [central-dogma.md](central-dogma.md) that the code is **degenerate
 
 > A single base change can be harmless (synonymous) or devastating (frameshift). The position and the reading frame decide which.
 
-![Variant-calling workflow from reads through alignment and pileup evidence to filtered VCF calls](img/variant-calling-pipeline.svg)
+![IGV genome-browser view of aligned sequencing reads and coverage around a genomic region](img/igv-read-alignment-example.png)
+
+*Image: [Viewing read alignments in IGV](https://rnabio.org/module-02-alignment/0002/05/02/AlignVis_IGV/).*
 
 ---
 

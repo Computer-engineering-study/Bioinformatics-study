@@ -108,7 +108,9 @@ Those four gaps are exactly why third-generation sequencing exists.
 8. Quality control → alignment → variant calling      ← the next pages
 ```
 
-![Comparison of Sanger, short-read NGS, and long-read sequencing tradeoffs](img/sequencing-platforms.svg)
+![Oxford Nanopore sequencing principle: DNA passes through a nanopore and changes in electrical current are used to infer sequence](img/nanopore-sequencing-principle.png)
+
+*Image: [Oxford Nanopore sequencing](https://www.yourgenome.org/theme/what-is-oxford-nanopore-technologies-ont-sequencing/), credited there to Laura Olivares Boldú, Wellcome Connecting Science.*
 
 **Note step 6: every base comes with a quality score.** The sequencer does not just say "A" — it says "A, and I'm 99.9% sure". That quality information is what the FASTQ format carries, and it is what quality control filters on.
 

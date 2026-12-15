@@ -69,6 +69,10 @@ If two residues are in physical contact in the folded protein, a mutation in one
 
 This is a **statistics** insight, not a chemistry insight. From a large MSA, you can detect residue–residue contacts purely by looking at co-variation. AlphaFold turned those contacts into 3D structure at scale.
 
+![Example predicted protein fold rendered as a ribbon structure](img/alphafold-protein-example.png)
+
+*Image: [AlphaFold model example](https://biomodel.uah.es/Jmol/fold_AI/index.htm).*
+
 ### Reading the confidence
 
 | pLDDT | Meaning |

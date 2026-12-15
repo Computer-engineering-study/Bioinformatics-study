@@ -108,7 +108,9 @@ where:
 | $n$ | your gene list (400) |
 | $k$ | overlap observed (30) |
 
-![GO enrichment workflow comparing a selected gene list with its background universe and applying false-discovery-rate correction](img/go-enrichment.svg)
+![Example Gene Ontology enrichment dot plot; dot size and color encode count and adjusted significance](img/go-enrichment-dotplot.png)
+
+*Image: [Enrichment dot plot](http://yulab-smu.top/clusterProfiler-book/chapter12.html).*
 
 ### The multiple-testing trap (again)
 
