@@ -203,19 +203,6 @@ Read top to bottom; each row depends on the row above.
                                        └────────────────┘
 ```
 
----
-
-## ✅ If you have one evening — read these six
-
-1. [central-dogma.md](central-dogma.md) — the frame
-2. [sequencing-technologies.md](sequencing-technologies.md) — how data exists
-3. [file-formats.md](file-formats.md) — what the data looks like
-4. [sequence-alignment.md](sequence-alignment.md) — the core algorithm
-5. [variants-and-mutation.md](variants-and-mutation.md) — the main application
-6. [dna-computing.md](dna-computing.md) — the conceptual payoff
-
----
-
 ## 📝 About this repo
 
 Part of the **Bioinformatics Learning Series** — built to bridge biology and computation.
