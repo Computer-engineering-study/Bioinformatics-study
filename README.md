@@ -97,6 +97,7 @@ If you can recite these three chains and point to the page that explains each li
 | Page | What it answers |
 | --- | --- |
 | [sequencing-technologies.md](sequencing-technologies.md) | How DNA becomes a text file |
+| [experimental-techniques.md](experimental-techniques.md) | Which experiment answers which biological question? |
 | [file-formats.md](file-formats.md) | FASTQ → SAM/BAM → VCF; the coordinate trap |
 | [Sequence Analysis Terminology.md](Sequence%20Analysis%20Terminology.md) | Glossary of the data vocabulary |
 | [molecular-biology-techniques.md](molecular-biology-techniques.md) | PCR, CRISPR, qPCR, electrophoresis |
